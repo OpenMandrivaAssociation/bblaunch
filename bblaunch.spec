@@ -12,6 +12,11 @@ Patch0: bblaunch-0.0.3.typo.patch
 License: GPL
 Group: Graphical desktop/Other
 Url: https://blackboxwm.sourceforge.net/
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires: pkgconfig(x11)
 
 %description
