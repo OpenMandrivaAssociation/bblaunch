@@ -27,7 +27,7 @@ visible on all workspaces and so on and so on.
 
 %prep
 %setup -q
-%patch0 -p1 -b .typo
+%patch 0 -p1 -b .typo
 
 %build
 # (blino) the default -O2 optimization makes bblaunch segfault
